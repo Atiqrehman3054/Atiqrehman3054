@@ -27,20 +27,64 @@ I'm a software developer from Peshawar, Pakistan, with 7+ years of experience bu
 
 ## Featured work
 
-| Project | What it is | Built with |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://basliapp.ch"><img src="images/basli.jpg" alt="Basli website" width="100%" /></a>
+<h3><a href="https://basliapp.ch">Basli</a></h3>
+<p>Swiss local-services marketplace: mobile apps, web app and admin panel.</p>
+<p><sub>Flutter · Next.js · Supabase · Stripe Connect</sub></p>
+<p><a href="https://basliapp.ch">Live preview</a> · <a href="https://apps.apple.com/ch/app/basli/id6818638708">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.basli.basli_mob">Google Play</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://tahirfootwear.com"><img src="images/tahir-footwear.jpg" alt="Tahir Footwear website" width="100%" /></a>
+<h3><a href="https://tahirfootwear.com">Tahir Footwear</a></h3>
+<p>Online store for Peshawari and Charsadda chappals, with admin panel.</p>
+<p><sub>Next.js · Supabase</sub></p>
+<p><a href="https://tahirfootwear.com">Live preview</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dzspk.com"><img src="images/dzs.jpg" alt="DZS Haute Couture website" width="100%" /></a>
+<h3><a href="https://dzspk.com">DZS Haute Couture</a></h3>
+<p>Online shop for shawls, fabrics and traditional wear.</p>
+<p><sub>Web</sub></p>
+<p><a href="https://dzspk.com">Live preview</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://jugo.pk"><img src="images/jugo.jpg" alt="JUGO website" width="100%" /></a>
+<h3><a href="https://jugo.pk">JUGO</a></h3>
+<p>Website for a Pakistani fruit juice brand.</p>
+<p><sub>Web</sub></p>
+<p><a href="https://jugo.pk">Live preview</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://premiumgrowthadvisor.com"><img src="images/premium-growth.jpg" alt="Premium Growth Advisor website" width="100%" /></a>
+<h3><a href="https://premiumgrowthadvisor.com">Premium Growth Advisor</a></h3>
+<p>Website for an accounting and tax services firm.</p>
+<p><sub>Web</sub></p>
+<p><a href="https://premiumgrowthadvisor.com">Live preview</a></p>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+### More projects
+
+| Project | What it is | Preview |
 |---|---|---|
-| [**Basli**](https://basliapp.ch) | Swiss local-services marketplace: iOS, Android, web and admin panel | Flutter, Next.js, Supabase, Stripe Connect |
-| [**Tahir Footwear**](https://tahirfootwear.com) | Online store for Peshawari and Charsadda chappals, with admin panel | Next.js, Supabase |
-| [**DZS Haute Couture**](https://dzspk.com) | Online shop for handcrafted pashmina shawls and bridal wear | Web |
-| [**JUGO**](https://jugo.pk) | Website for a Pakistani fruit juice brand | Web |
-| [**Premium Growth Advisor**](https://premiumgrowthadvisor.com) | Website for an accounting and tax services firm | Web |
-
-**More projects**
-
-- **Mevehicle:** UK vehicle-management app (Flutter, Firebase)
-- **ATS:** Swiss car-transport platform (Flutter, REST APIs)
-- **AI Dental Assistant:** WhatsApp and chat agent for a UK dental practice (LLM APIs, n8n, RAG), ongoing
-- **AI E-Commerce Platform:** Saudi platform with AI search and recommendations (React), ongoing
+| **Mevehicle** | UK vehicle app: toll tax, MOT reminders, PDF vehicle reports and admin panel | Built for the UK vehicle domain, so a preview is not available |
+| **ATS (Auto Transportation System)** | Swiss car-transport platform | Built for the car-transport domain, so a preview is not available |
+| **AI Dental Assistant** | Chat and WhatsApp agent for a UK dental practice (ongoing) | Built for a dental practice, so a preview is not available |
+| **AI E-Commerce Platform** | Saudi web platform with AI search and recommendations (ongoing) | Built for the e-commerce domain, so a preview is not available |
+| **WhyApp** | Real-time Flutter app, published on Google Play | Built as a mobile app, so a preview is not available |
+| **Daaem Field Suite** | Five apps for supermarket audits, attendance and competitor reporting | Built for a company's field operations, so a preview is not available |
+| **Blue Eye** | Shipped app | Built for a specific client, so a preview is not available |
+| **Omega Logistic** | Shipped app | Built for the logistics domain, so a preview is not available |
+| **Celebratey** | Shipped app | Built for a specific client, so a preview is not available |
 
 ## GitHub
 
