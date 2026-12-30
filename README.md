@@ -1,10 +1,4 @@
-You're signed in there and the editor is empty, so I'll try to fill it and commit from your Chrome now.
 
-The page in your screenshot is the right one, but **the editor is still empty**, so nothing is published yet. I can see your screenshot, but I still can't control your Chrome because the Claude extension isn't connecting.
-
-You're one paste away. Copy the code below, paste it where it says **"Enter file contents here"**, then click **Commit changes** and confirm.
-
-````markdown
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:00B8D4&height=200&section=header&text=Atiq%20Ur%20Rehman&fontSize=46&fontColor=ffffff&desc=Mobile%20%26%20Full-Stack%20Developer%20%7C%20AI%20Agents&descAlignY=60" alt="Atiq Ur Rehman, Mobile and Full-Stack Developer, AI Agents" width="100%" />
 </p>
@@ -55,6 +49,3 @@ Have an app, website or AI agent idea? [Message me on WhatsApp](https://wa.me/92
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:00B8D4&height=100&section=footer" alt="" width="100%" />
 </p>
-````
-
-Then send me "done" or a screenshot of [your profile](https://github.com/Atiqrehman3054), and I'll check that everything looks right.
