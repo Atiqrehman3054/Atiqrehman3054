@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 300' width='1200' height='300'>
+<style>.w1{animation:s 9s linear infinite}.w2{animation:s 14s linear infinite reverse}@keyframes s{from{transform:translateX(0)}to{transform:translateX(-600px)}}
+.n{animation:in 1.2s ease-out both}@keyframes in{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.r{opacity:0;animation:r 9s infinite}.a{animation-delay:0s}.b{animation-delay:3s}.c{animation-delay:6s}
+@keyframes r{0%{opacity:0}5%,28%{opacity:1}33%,100%{opacity:0}}</style>
+<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0B1F3A'/><stop offset='1' stop-color='#007C91'/></linearGradient><clipPath id='c'><rect width='1200' height='300' rx='18'/></clipPath></defs>
+<g clip-path='url(#c)'><rect width='1200' height='300' fill='url(#g)'/>
+<g class='n' font-family='Segoe UI,Helvetica,Arial,sans-serif' text-anchor='middle' fill='#fff'><text x='600' y='115' font-size='58' font-weight='700'>Atiq Ur Rehman</text></g>
+<g font-family='Segoe UI,Helvetica,Arial,sans-serif' text-anchor='middle' fill='#7FE7F5' font-size='27'><text class='r a' x='600' y='172'>Flutter and Mobile App Developer</text><text class='r b' x='600' y='172'>Full-Stack Developer: Next.js and Supabase</text><text class='r c' x='600' y='172'>AI Agent Builder</text></g>
+<path class='w1' d='M0 235 q150 -45 300 0 q150 45 300 0 q150 -45 300 0 q150 45 300 0 q150 -45 300 0 q150 45 300 0 q150 -45 300 0 q150 45 300 0 V300 H0 Z' fill='#00B8D4' opacity='0.35'/><path class='w2' d='M0 255 q150 -35 300 0 q150 35 300 0 q150 -35 300 0 q150 35 300 0 q150 -35 300 0 q150 35 300 0 q150 -35 300 0 q150 35 300 0 V300 H0 Z' fill='#ffffff' opacity='0.18'/></g></svg>

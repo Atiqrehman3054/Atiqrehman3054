@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://atiqrehman-3054.web.app/" alt="Atiq Ur Rehman, Mobile and Full-Stack Developer, AI Agents" width="100%" />
+  <img src="banner.svg" alt="Atiq Ur Rehman, Mobile and Full-Stack Developer, AI Agents" width="100%" />
 </p>
 
 <p align="center">
@@ -42,10 +42,28 @@ I'm a software developer from Peshawar, Pakistan, with 7+ years of experience bu
 - **AI Dental Assistant:** WhatsApp and chat agent for a UK dental practice (LLM APIs, n8n, RAG), ongoing
 - **AI E-Commerce Platform:** Saudi platform with AI search and recommendations (React), ongoing
 
+## GitHub
+
+<p>
+  <a href="https://github.com/Atiqrehman3054?tab=followers"><img src="https://img.shields.io/github/followers/Atiqrehman3054?style=for-the-badge&logo=github&color=0B1F3A" alt="Followers" /></a>
+  <a href="https://github.com/Atiqrehman3054?tab=repositories"><img src="https://img.shields.io/github/stars/Atiqrehman3054?style=for-the-badge&logo=github&color=007C91&label=Total%20stars" alt="Total stars" /></a>
+</p>
+
+| Repository | About | Stars | Language |
+|---|---|---|---|
+| [**flutter_course**](https://github.com/Atiqrehman3054/flutter_course) | Flutter course code | ![Stars](https://img.shields.io/github/stars/Atiqrehman3054/flutter_course?style=flat-square&color=00B8D4) | ![Language](https://img.shields.io/github/languages/top/Atiqrehman3054/flutter_course?style=flat-square) |
+| [**flutter-payment**](https://github.com/Atiqrehman3054/flutter-payment) | Payments in Flutter | ![Stars](https://img.shields.io/github/stars/Atiqrehman3054/flutter-payment?style=flat-square&color=00B8D4) | ![Language](https://img.shields.io/github/languages/top/Atiqrehman3054/flutter-payment?style=flat-square) |
+| [**Google-facebook-Auth**](https://github.com/Atiqrehman3054/Google-facebook-Auth) | Google and Facebook sign-in | ![Stars](https://img.shields.io/github/stars/Atiqrehman3054/Google-facebook-Auth?style=flat-square&color=00B8D4) | ![Language](https://img.shields.io/github/languages/top/Atiqrehman3054/Google-facebook-Auth?style=flat-square) |
+| [**google-map**](https://github.com/Atiqrehman3054/google-map) | Google Maps integration | ![Stars](https://img.shields.io/github/stars/Atiqrehman3054/google-map?style=flat-square&color=00B8D4) | ![Language](https://img.shields.io/github/languages/top/Atiqrehman3054/google-map?style=flat-square) |
+| [**Api-integration**](https://github.com/Atiqrehman3054/Api-integration) | REST API integration | ![Stars](https://img.shields.io/github/stars/Atiqrehman3054/Api-integration?style=flat-square&color=00B8D4) | ![Language](https://img.shields.io/github/languages/top/Atiqrehman3054/Api-integration?style=flat-square) |
+| [**rideshare**](https://github.com/Atiqrehman3054/rideshare) | Ride sharing app | ![Stars](https://img.shields.io/github/stars/Atiqrehman3054/rideshare?style=flat-square&color=00B8D4) | ![Language](https://img.shields.io/github/languages/top/Atiqrehman3054/rideshare?style=flat-square) |
+
+[See all repositories](https://github.com/Atiqrehman3054?tab=repositories)
+
 ## Let's work together
 
 Have an app, website or AI agent idea? [Message me on WhatsApp](https://wa.me/923068061710) or [send an email](mailto:atiqrehman3054@gmail.com).
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:00B8D4&height=100&section=footer" alt="" width="100%" />
+  <img src="footer.svg" alt="" width="100%" />
 </p>
