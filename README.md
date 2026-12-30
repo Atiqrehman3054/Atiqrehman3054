@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:00B8D4&height=200&section=header&text=Atiq%20Ur%20Rehman&fontSize=46&fontColor=ffffff&desc=Mobile%20%26%20Full-Stack%20Developer%20%7C%20AI%20Agents&descAlignY=60" alt="Atiq Ur Rehman, Mobile and Full-Stack Developer, AI Agents" width="100%" />
+  <img src="https://atiqrehman-3054.web.app/" alt="Atiq Ur Rehman, Mobile and Full-Stack Developer, AI Agents" width="100%" />
 </p>
 
 <p align="center">
